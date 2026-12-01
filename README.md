@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35651121/README.md)
 # What Makes an NBA Shot Go In?
 
 **DCS 211 Final Project — David Samborik**
